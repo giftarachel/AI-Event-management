@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-ombre-gradient min-h-screen font-sans text-gray-800 antialiased;
+    background-attachment: fixed;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-white/60 backdrop-blur-md shadow-lg border border-white/40 rounded-2xl p-6;
+  }
+  .gradient-btn {
+    @apply bg-gradient-to-r from-brand-lightPurple to-brand-lightBlue text-white font-medium py-2 px-6 rounded-xl hover:opacity-90 transition-opacity shadow-md;
+  }
+}
